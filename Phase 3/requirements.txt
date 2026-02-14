@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+indic-nlp-library
+scikit-learn
+scipy
+torch
+accelerate>=0.26.0
+transformers
+datasets
+sentence-transformers
+bertopic
+umap-learn
+hdbscan
